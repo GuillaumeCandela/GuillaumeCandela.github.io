@@ -1,6 +1,6 @@
 ---
 layout: about
-title: FRHistS
+title: about
 permalink: /
 subtitle: <a href='#'>Cardiff University</a>. College of Arts, Humanities and Social Sciences.
 profile:
